@@ -8,4 +8,4 @@ Other attempts to solve the problem of generation of random Latin squares with v
 
 * Simple iterative method with backtracking (slow)
 * Koscielny product of two LSs (not uniformly distributed)
-* Various swapping methods: cycle-swapping, random-swapping, etc.
+* Various swapping methods: cycle-swapping (can loop forever), etc.
