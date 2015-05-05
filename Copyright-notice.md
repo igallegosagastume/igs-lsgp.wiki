@@ -1,0 +1,17 @@
+## Introduction
+
+This package contains implementations for generating random Latin Squares. Together with this implementation, different methods for drawing incidence cubes and LSs with OpenGL (JOGL2.1) are provided. JOGL jars for Windows 64-bit plattforms are packed into the lib folder of the project; if you want to check out the project using a different plattform, you should follow the instructions in the jogl web page:
+
+https://jogamp.org/wiki/index.php/Setting_up_a_JogAmp_project_in_your_favorite_IDE#Eclipse_IDE_project
+
+Any feedback, help or comments are welcomed. Feel free to report issues and contribute to the project.
+
+Thank you !!
+Ignacio Gallego Sagastume.
+
+PD: Remember that this software is free software protected under the terms of GNU General Public Licence (GPL v3) and it is distributed WITHOUT ANY WARRANTY.
+
+
+After downloading the sources, please see the [Usage] page for sample modes of usage of the package.
+
+To learn more about the implementation, you can see [the jacomatt package](the jacomatt package) and the [basic generation](basic generation).
