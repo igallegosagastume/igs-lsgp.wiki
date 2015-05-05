@@ -6,6 +6,6 @@ Apart from the J&M's implmentation, there is another method I have developed tha
 
 Other attempts to solve the problem of generation of random Latin squares with various results are presented in the package:
 
-* Simple iterative method with backtracking (slow)
+* [Simple iterative method](Simple generation) with backtracking (slow)
 * Koscielny product of two LSs (not uniformly distributed)
 * Various swapping methods: cycle-swapping (can loop forever), etc.
