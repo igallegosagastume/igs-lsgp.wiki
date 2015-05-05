@@ -1,11 +1,11 @@
 #summary The jacomatt package
 
-= The {{{jacomatt}}} package =
+= The `jacomatt` package =
 
 In this package you will find the classes related to the Jacobson & Matthews method for generating Latin squares.
 
 Basically, it is composed by 3 main classes:
-  * {{{IncidenceCube}}}
+  * `IncidenceCube`
   * {{{IncidenceCubeWithDebugging}}}
   * {{{EfficientIncidenceCube}}}
 
