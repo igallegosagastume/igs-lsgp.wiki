@@ -1,4 +1,4 @@
-Welcome to the "Ignacio Gallego Sagastume's Latin Square Generation Package" (igs-lsgp for short).
+Welcome to the "Ignacio Gallego Sagastume's Latin Square Generation Package" (**igs-lsgp** for short).
 
 Within this project, you will find a bunch of methods to generate Latin Squares. For example, two implmenetations of the Jacobson & Matthews' method: one that seeks efficiency and the other that presents the results and the generation process in a graphical form (using OpenGL). This graphical process is supposed to be useful for educational purposes.
 
