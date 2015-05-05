@@ -10,7 +10,7 @@ https://jogamp.org/wiki/index.php/Setting_up_a_JogAmp_project_in_your_favorite_I
 
 ### Downloading the project
 
-After downloading the sources, please see the [usage](usage) page for sample modes of usage of the package.
+After downloading the sources, please see the [usage](API usage) page for sample modes of usage of the package.
 
 To learn more about the implementation, you can see [the jacomatt package](the jacomatt package) and the [basic generation](basic generation) implementation.
 
