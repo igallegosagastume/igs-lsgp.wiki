@@ -2,36 +2,28 @@
 
 ### Basic Generation 
 
-The basic usage is as follows:
+The basic usage of the API is as follows:
 
-`LatinSquare ls = new SimpleGen(n).genLS();`
-
-`try {`
-
-  `ls.writeToFile("c:\\latinSquare.txt");`
-
-`} catch (Exception e) {`
-
-  `System.out.println("Could not write to file");`
-
-`}`
-
-`System.out.println(ls);`
-
+    LatinSquare ls = new SimpleGen(n).genLS();
+    try {
+      ls.writeToFile("c:\\latinSquare.txt");
+    } catch (Exception e) {
+      System.out.println("Could not write to file");
+    }
+    System.out.println(ls);//prints LS in console
 
 ### Jacobson & Matthews method implementation
 
-The basic use of the package is as follows:
+The basic use of the [jacomatt package](the jacomatt package) is as follows:
 
-`
-IncidenceCube ic = new IncidenceCube(256);
+    IncidenceCube ic = new IncidenceCube(256);`
 
-//shuffle makes n^3 +/-1-moves
-int i = ic.shuffle();
+    //shuffle makes n^3 +/-1-moves
+    int i = ic.shuffle();
 		
-System.out.println("Iterations: "+i);
-System.out.println(ic);//prints the resulting Latin square to console
-`
+    System.out.println("Iterations: "+i);
+    System.out.println(ic);//prints the resulting Latin square to console
+
 
 Alternatively, you can view the results in 3D, with the OpenGL drawing method:
 
