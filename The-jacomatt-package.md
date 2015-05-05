@@ -1,4 +1,4 @@
-#The `jacomatt` package
+## The `jacomatt` package
 
 In this package you will find the classes related to the Jacobson & Matthews method for generating Latin squares.
 
