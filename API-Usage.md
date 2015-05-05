@@ -1,6 +1,6 @@
 ## Usage of the Package
 
-### Basic Generation 
+### Simple Generation 
 
 The basic usage of the API is as follows:
 
@@ -27,14 +27,11 @@ The basic use of the [jacomatt package](the jacomatt package) is as follows:
 
 Alternatively, you can view the results in 3D, with the OpenGL drawing method:
 
-`
-IncidenceCube ic = new IncidenceCube(30);//n must be smaller because of the drawing speed limitation
+    IncidenceCube ic = new IncidenceCube(30);//n must be smaller because of the drawing speed limitation
+    //shuffle makes n^3 +/-1-moves
+    int i = ic.shuffle();
+    ic.drawIncidenceCube();//draw the Incidence Cube in a new Window.
 
-//shuffle makes n^3 +/-1-moves
-int i = ic.shuffle();
-
-ic.drawIncidenceCube();//draw the Incidence Cube in a new Window.
-`
 
 Key reference:
   * SPACE BAR: Makes a +-1-move
@@ -50,46 +47,36 @@ Key reference:
 
 Or you can use de fast generation classes the following way:
 
-`
-EfficientIncidenceCube ic = new EfficientIncidenceCube(256);
-
-//shuffle makes n^3 +/-1-moves
-int i = ic.shuffle();
-                
-System.out.println("Iterations: "+i);
-System.out.println(ic);
-`
+    EfficientIncidenceCube ic = new EfficientIncidenceCube(256);
+    //shuffle makes n^3 +/-1-moves
+    int i = ic.shuffle();      
+    System.out.println("Iterations: "+i);
+    System.out.println(ic);
 
 To compute how fast this scheme is, you can call the following method in the Main class of the package jacomatt.main :
 
-`
-public static void computeICTimeForEfficientLS(int n) {
-  long startTime = System.nanoTime();
-  EfficientIncidenceCube ic = new EfficientIncidenceCube(n);
-
-  //shuffle makes n^3 +/-1-moves
-  int i = ic.shuffle();
-
-  System.out.println("Iterations: "+i);
-  long endTime = System.nanoTime();
-
-  long duration = endTime - startTime;
-  double secs = duration/1000000000d;
-  System.out.println("LS generated in: "+secs+" seconds.");
-  System.out.println(ic);
-}
-`
+    public static void computeICTimeForEfficientLS(int n) {
+      long startTime = System.nanoTime();
+      EfficientIncidenceCube ic = new EfficientIncidenceCube(n);
+    
+      //shuffle makes n^3 +/-1-moves
+      int i = ic.shuffle();
+      System.out.println("Iterations: "+i);
+      long endTime = System.nanoTime();
+      long duration = endTime - startTime;
+      double secs = duration/1000000000d;
+      System.out.println("LS generated in: "+secs+" seconds.");
+      System.out.println(ic);
+    } 
 
 ### Step by Step Generation
 
 From the main method you can call debugIncidenceCube(15) for example; a new window will open and you can follow a step by step generation (by pressing the space bar key), from a initially cyclic cube.
 
-`
-public static void debugIncidenceCube(int n) {
-  IncidenceCubeWithDebugging ic = new IncidenceCubeWithDebugging(n);
-  ic.drawIncidenceCube();
-}
-`
+    public static void debugIncidenceCube(int n) {
+      IncidenceCubeWithDebugging ic = new IncidenceCubeWithDebugging(n);
+      ic.drawIncidenceCube();
+    }
 
 The key reference will be the same as above except for the space bar behaviour:
 
