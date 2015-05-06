@@ -16,7 +16,7 @@ The basic usage of the API is as follows:
 
 The basic use of the [jacomatt package](the jacomatt package) is as follows:
 
-    IncidenceCube ic = new IncidenceCube(256);`
+    IncidenceCube ic = new IncidenceCube(256);
 
     //shuffle makes n^3 +/-1-moves
     int i = ic.shuffle();
