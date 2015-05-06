@@ -37,3 +37,5 @@ Although the generated LSs are not useful in cryptography, they can be useful in
 ### Simple generation with random swapping
 
 This method is based on the SimpleGen method. It fills the square by rows and columns sequentially, but without avoiding collissions: the rows are generated trying not to repeat symbols, but when the intersection between the available symbols in row and column is empty, the repeated symbol is written anyway, allowing collissions temporarily. When a row is completed, if there are any collissions, the method `fixRow()` makes a sequence of random swappings until the row has no collissions. The swappings are as follows: the algorithm takes a column with a collission and another (different from the previous one) randomly (equiprobably among the other columns) and makes the swap. If the number of total collissions is incremented, the swap is made again (undoing the change). This simple procedure converges very fast into a row without collissions.
+
+The efficiency and uniformity of the results is very good. It finishes in n^3 steps and the generated LSs are approximately uniformly distributed.
