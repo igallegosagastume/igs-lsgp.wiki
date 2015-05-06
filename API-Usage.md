@@ -27,7 +27,7 @@ The basic use of the [jacomatt package](the jacomatt package) is as follows:
 
 Alternatively, you can view the results in 3D, with the OpenGL drawing method:
 
-    IncidenceCube ic = new IncidenceCube(30);//n must be smaller because of the drawing speed limitation
+    IncidenceCube ic = new IncidenceCube(30);
     //shuffle makes n^3 +/-1-moves
     int i = ic.shuffle();
     ic.drawIncidenceCube();//draw the Incidence Cube in a new Window.
