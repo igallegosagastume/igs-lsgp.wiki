@@ -21,6 +21,10 @@ will open a window with an incidence cube of J&M's implementation ready to be sh
 
 ![Initial Latin square](https://lh3.googleusercontent.com/sCNc-xPijzjBvri6yeUShBwgC-1vVtuibC7N92M94D6e67HGfPdoUAgsUsNDHAE_Jw3m=s156)
 
+Pressing the space bar, a +/- 1 move is made:
+
+![Intermediate Latin square](https://lh3.googleusercontent.com/gAs6qNZ10stWmOpVL_rLvxkO97cvczJ7fx5LpAhyhegpSC67Nn0cIcNgM-tAKaAcNHxT=s86)
+
 For the `basicImpl` package:
 
     C:\Users\igallego\igs-lsgp>java -jar basicGen.jar
