@@ -15,7 +15,7 @@ After downloading the sources, please see the [usage](API usage) page for sample
 To learn more about the implementation, you can see [the jacomatt package](the jacomatt package) and the [basic generation](basic generation) implementation.
 
 ### Contribute
-Any feedback, help or comments are welcomed. Feel free to report issues and contribute to the project.
+Any feedback, help or comments are welcome. Feel free to report issues and contribute to the project.
 
 Best regards.
 
