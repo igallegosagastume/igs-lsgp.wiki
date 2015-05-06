@@ -26,6 +26,9 @@ For the `basicImpl` package:
     Usage: <method> <LS order> [write <path>]
     Where <method> ::= simple | product | swapping
 
+
+There are also two statistic tests that run on the Random-Swapping algorithm and over Jacobson & Matthews: Kolmogorov-Smirnov and Chi-Square tests. You can run any test indicating the number of generations (very large number compared to L(n), the number of different LSs of order n) and the order of the generated LSs (4 or 5).
+
 For the Kolmogorov-Smirnov test class:
 
     C:\Users\igallego\igs-lsgp>java -jar KSTest.jar
