@@ -17,7 +17,7 @@ Using the first example:
 
     C:\Users\igallego\igs-lsgp>java -jar jacomatt64.jar debug ic 25
 
-will open a window with an incidence cube of J&M's implementation ready to be shuffled.
+will open a window with an incidence cube of J&M's implementation ready to be shuffled. Use the keyboard keys specified in [Usage](API usage) section to rotate, zoom and make +/- 1 moves on the square.
 
 For the `basicImpl` package:
 
