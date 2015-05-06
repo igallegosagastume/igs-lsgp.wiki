@@ -71,7 +71,7 @@ To compute how fast this scheme is, you can call the following method in the Mai
 
 ### Step by Step Generation
 
-From the main method you can call debugIncidenceCube(15) for example; a new window will open and you can follow a step by step generation (by pressing the space bar key), from a initially cyclic cube.
+From the main method you can call `debugIncidenceCube(15)` for example; a new window will open and you can follow a step by step generation (by pressing the space bar key), from a initially cyclic cube.
 
     public static void debugIncidenceCube(int n) {
       IncidenceCubeWithDebugging ic = new IncidenceCubeWithDebugging(n);
