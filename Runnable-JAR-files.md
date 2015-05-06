@@ -28,6 +28,7 @@ Pressing the space bar, a +/- 1 move is made:
 Resulting in a shuffled LS:
 
 ![Final Latin square](https://lh3.googleusercontent.com/gutjbw2et5HFm9lBPozZqURnMCWvnHlLE6vgGkslNR63KdvVt08fR99yR9FM_xq5hPKoi7s=s88)
+
 For the `basicImpl` package:
 
     C:\Users\igallego\igs-lsgp>java -jar basicGen.jar
