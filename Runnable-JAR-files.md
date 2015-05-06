@@ -19,7 +19,7 @@ Using the first example:
 
 will open a window with an incidence cube of J&M's implementation ready to be shuffled. Use the keyboard keys specified in [Usage](API usage) section to rotate, zoom and make +/- 1 moves on the square.
 
-![Initial Latin square](https://drive.google.com/file/d/0B7phOspI0Ey9TTE1Ul9jUmEtaW8/view)
+![Initial Latin square](https://lh3.googleusercontent.com/sCNc-xPijzjBvri6yeUShBwgC-1vVtuibC7N92M94D6e67HGfPdoUAgsUsNDHAE_Jw3m=s156)
 
 For the `basicImpl` package:
 
