@@ -1,3 +1,3 @@
 
 ***
-Copyright 2012-2015 by IGS Software 
+Copyright 2012-2015 by Ignacio Gallego Sagastume Software 
