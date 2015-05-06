@@ -4,6 +4,7 @@
 
 The basic usage of the API is as follows:
 
+```java
     LatinSquare ls = new SimpleGen(n).genLS();
     try {
       ls.writeToFile("c:\\latinSquare.txt");
@@ -11,6 +12,7 @@ The basic usage of the API is as follows:
       System.out.println("Could not write to file");
     }
     System.out.println(ls);//prints LS in console
+```
 
 ### Jacobson & Matthews method implementation
 
