@@ -13,3 +13,33 @@ As an entry point to every implementation in the igs-lsgp package, you can gener
     Example 1: debug ic 25
     Example 2: compute efficient 256
 
+Using the first example:
+
+    C:\Users\igallego\igs-lsgp>java -jar jacomatt64.jar debug ic 25
+
+will open a window with an incidence cube of J&M's implementation ready to be shuffled.
+
+For the `basicImpl` package:
+
+    C:\Users\igallego\igs-lsgp>java -jar basicGen.jar
+    
+    Usage: <method> <LS order> [write <path>]
+    Where <method> ::= simple | product | swapping
+
+For the Kolmogorov-Smirnov test class:
+
+    C:\Users\igallego\igs-lsgp>java -jar KSTest.jar
+    
+    Usage: [ RS | JM ] <generations> <LS order>
+    Example 1: RS 1000000 4
+    Example 2: JM 10000000 5
+
+For the Chi-Square test class:
+
+    C:\Users\igallego\igs-lsgp>java -jar Chi2Test.jar
+    
+    Usage: [ RS | JM ] <generations> <LS order>
+    Example 1: RS 1000000 4
+    Example 2: JM 10000000 5
+
+
