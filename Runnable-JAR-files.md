@@ -36,7 +36,7 @@ For the `basicImpl` package:
     Usage: <method> <LS order> [write <path>]
     Where <method> ::= simple | product | swapping
 
-As an example on how to use the random-swapping method to generate a LS of order 10, you will have the following console I/O:
+As an example on how to use the random-swapping method to generate a LS of order 10, consider the following console I/O:
 
     C:\Users\igallego\igs-lsgp>java -jar basicGen.jar swapping 10 write c:\ls.txt
     
