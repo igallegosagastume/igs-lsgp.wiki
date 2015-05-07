@@ -1,3 +1,7 @@
+### Project name
+
+**igs-lsgp** stands for _"Ignacio Gallego Sagastume's Latin Square Generation package"_. It's a Java eclipse project that contains algorithms to generate Random Latin Squares that are approximately uniformly distributed.
+
 ### Free software licence
 
 Remember that this software is free software protected under the terms of GNU General Public Licence (GPL v3) and it is distributed WITHOUT ANY WARRANTY.
