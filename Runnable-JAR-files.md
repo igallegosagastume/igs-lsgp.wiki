@@ -19,7 +19,7 @@ Using the first example:
 
 will open a window with an incidence cube of J&M's implementation ready to be shuffled. Use the keyboard keys specified in [Usage](API usage) section to rotate, zoom and make +/- 1 moves on the square.
 
-![Initial Latin square](http://imgur.com/T1XvDpU)
+![Initial Latin square](http://i.imgur.com/T1XvDpU.png)
 
 Pressing the space bar, a +/- 1 move is made:
 
@@ -74,5 +74,4 @@ For the Chi-Square test class:
     Usage: [ RS | JM ] <generations> <LS order>
     Example 1: RS 1000000 4
     Example 2: JM 10000000 5
-
 
