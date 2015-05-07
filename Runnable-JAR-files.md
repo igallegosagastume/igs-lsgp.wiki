@@ -23,11 +23,11 @@ will open a window with an incidence cube of J&M's implementation ready to be sh
 
 Pressing the space bar, a +/- 1 move is made:
 
-![Intermediate Latin square](https://lh3.googleusercontent.com/gAs6qNZ10stWmOpVL_rLvxkO97cvczJ7fx5LpAhyhegpSC67Nn0cIcNgM-tAKaAcNHxT=s86)
+![Intermediate Latin square](http://i.imgur.com/map4wVM.png)
 
 Resulting in a shuffled LS:
 
-![Final Latin square](https://lh3.googleusercontent.com/gutjbw2et5HFm9lBPozZqURnMCWvnHlLE6vgGkslNR63KdvVt08fR99yR9FM_xq5hPKoi7s=s88)
+![Final Latin square](http://i.imgur.com/tFPpaCU.png)
 
 For the `basicImpl` package:
 
