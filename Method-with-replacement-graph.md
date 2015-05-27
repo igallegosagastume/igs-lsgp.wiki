@@ -1,9 +1,12 @@
 In this method, when a collision ocurrs at row-column (r,c), the algorithm seeks to free an element from the current row, that is also available in column c. It constructs a graph of possible replacement for every position in the row (per column). A chain of replacements take place until the selected element is freed and there are no repetitions in the row. Example:
 
+
+´´´Java
              avail. in col 5=[1,2,3,5]
    3 1 5 2 0 4
    2 3 4 1 5 0
    4 5 2 3 1      avail. in row=[0]
+´´´
 
 Graph of possible replacement by position:
     0   --> [0,1,5]
