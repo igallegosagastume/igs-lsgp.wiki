@@ -19,7 +19,7 @@ Graph of possible replacement by position:
     5   --> [1,2,3,5]
 ```
 
-First chosen element is 2 (avail in col. 5). Then, the 2 element is replace by another symbol available in that position (1):
+First chosen element is 2 (randomly chosen from the set avail in col. 5). Then, the 2 element is replace by another symbol available in that position (1):
 
 ```java
    3 1 5 2 0 4
