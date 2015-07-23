@@ -5,7 +5,7 @@ In this method, when a collision ocurrs, the row is completed using the elements
      //take an index i at random from "columnsWithRepetitions"
      //take another index j at random (i different from j)
      //swap i and j elements in current row (last generated)
-     if (columnsWithRepetitions.size() is greater that before) {
+     if (columnsWithRepetitions.size() is greater than before) {
        //swap again elements i and j (undoing the change)
      }
    until (columnsWithRepetitions.size()==0)
