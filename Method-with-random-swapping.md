@@ -1,4 +1,4 @@
-In this method, when a collision ocurrs, the row is completed using the elements available in the row (possibly causing collisions in some columns). The row will have no repetitions, but some elements will be repeated in some columns (with previous generated rows and the current row). The set "columnsWithRepetitions" is created, indicating which columns have repetitions. Then, a process "fixRow()" is ran, that performs random swappings in this way:
+In this method, when a collision ocurrs, the row is completed using the elements available in the row (possibly causing collisions in some columns). The row will have no repetitions, but some elements will be repeated in some columns (with previous generated rows and the current row). The set "columnsWithRepetitions" is created, indicating which columns have repetitions. Then, a process "fixRow()" is run, that performs random swappings in this way:
 
 ```java
    repeat
