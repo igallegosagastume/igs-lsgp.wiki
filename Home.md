@@ -1,4 +1,4 @@
-![Mixed Incidence Cube](http://postimg.org/image/4kuxt4md1/)
+![Mixed Incidence Cube](http://s18.postimg.org/91kbfsxqh/30_11.png)
 
 Welcome to igs-lsgp (*) !!
 
