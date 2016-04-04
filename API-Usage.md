@@ -5,7 +5,10 @@
 The basic usage of the API is as follows:
 
 ```java
-    LatinSquare ls = new SimpleGen(n).genLS();
+   
+    IRandomLatinSquareGenerator generator = new SimpleGenWithBacktracking(n)   
+    ILatinSquare ls = generator.generateLS();
+
     try {
       ls.writeToFile("c:\\latinSquare.txt");
     } catch (Exception e) {
@@ -19,13 +22,12 @@ The basic usage of the API is as follows:
 The basic use of the [jacomatt package](the jacomatt package) is as follows:
 
 ```java
-    IncidenceCube ic = new IncidenceCube(256);
+    IRandomLatinSquareGenerator generator = new JacobsonMatthewsLSGenerator(n);
 
-    //shuffle makes n^3 +/-1-moves
-    int i = ic.shuffle();
+    //generateLS calls shuffle() that makes n^3 +/-1-moves
+    ILatinSquare ls = generator.generateLS();
 		
-    System.out.println("Iterations: "+i);
-    System.out.println(ic);//prints the resulting Latin square to console
+    System.out.println(ls);//prints the resulting incidence cube to console
 ```
 
 Alternatively, you can view the results in 3D, with the OpenGL drawing method:
@@ -33,7 +35,7 @@ Alternatively, you can view the results in 3D, with the OpenGL drawing method:
 ```java
     IncidenceCube ic = new IncidenceCube(30);
     //shuffle makes n^3 +/-1-moves
-    int i = ic.shuffle();
+    int i = ic.shuffle();//optional
     ic.drawIncidenceCube();//draw the Incidence Cube in a new Window.
 ```
 
@@ -47,17 +49,6 @@ Key reference:
   * ARROW KEY RIGHT: Increase rotational speed in y-axis
   * LETTER "A": Toggle show axis letters
 
-### Efficient Generation
-
-Or you can use de fast generation classes the following way:
-
-```java
-    EfficientIncidenceCube ic = new EfficientIncidenceCube(256);
-    //shuffle makes n^3 +/-1-moves
-    int i = ic.shuffle();      
-    System.out.println("Iterations: "+i);
-    System.out.println(ic);
-```
 To compute how fast this scheme is, you can call the following method in the Main class of the package jacomatt.main :
 
 ```java
