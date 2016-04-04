@@ -10,6 +10,7 @@ Other attempts to solve the problem of generation of random Latin squares with v
 
 * [Simple iterative method](Simple generation) with backtracking (slow and infeasible for orders greater than 30)
 * Koscielny product of two LSs (very fast but not uniformly distributed)
+* Simple generation with restarting row: useful for small orders (less than 30), and uniformly distributed
 * Various swapping methods: Simple generation with swapping, cycle-swapping (deprecated)
 * The [method with random-swapping](Method with random swapping): The method is fast with a not uniform but acceptable distribution for orders greater than 30
 * [Method with replacement graph](Method with replacement graph): Very fast generation with a not uniform but acceptable distribution for orders greater than 30
