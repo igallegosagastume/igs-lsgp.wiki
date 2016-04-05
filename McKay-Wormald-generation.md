@@ -1,4 +1,4 @@
-#McKay Wormald latin rectangle generation method
+##McKay Wormald latin rectangle generation method
  
 This method is under development, but can be used already.
 
