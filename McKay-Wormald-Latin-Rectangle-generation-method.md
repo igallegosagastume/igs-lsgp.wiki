@@ -10,3 +10,6 @@ It implements the McKay-Wormald method for generating Latin Rectangles of k * n 
     IRandomLatinSquareGenerator generator = new McKayLRGenerationMethod(k,n);
 
     ILatinSquare ls = generator.generateLS();
+´´´´
+
+That gives a ILatinSquare ls that is really a ILatinRectangle.
