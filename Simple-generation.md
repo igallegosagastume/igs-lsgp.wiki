@@ -19,10 +19,10 @@ The number of collissions increases exponentially as the order of the generated 
 The product operation, developed by Koscielny, is easily implemented in Java:
 
 ```java
-    protected LatinSquare product(LatinSquare ls1, LatinSquare ls2) throws Exception {
+    protected ILatinSquare product(ILatinSquare ls1, ILatinSquare ls2) throws Exception {
       int n1 = ls1.size();
       int n2 = ls2.size();
-      LatinSquare result = new LatinSquare(n1*n2);
+      ILatinSquare result = new PrimitiveIntArrayLatinSquare(n1*n2);
     
       for (int x=0; x < n1*n2; x++) {
         for (int y=0; y < n1*n2; y++) {
