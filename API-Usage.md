@@ -5,8 +5,8 @@
 The basic usage of the API is as follows:
 
 ```java
-   
-    IRandomLatinSquareGenerator generator = new SimpleGenWithBacktracking(n)   
+    //create a IRandomLatinSquareGenerator (there are 7 implementations so far)
+    IRandomLatinSquareGenerator generator = new SimpleGenWithBacktracking(n);  
     ILatinSquare ls = generator.generateLS();
 
     try {
@@ -35,7 +35,7 @@ Alternatively, you can view the results in 3D, with the OpenGL drawing method:
 ```java
     IncidenceCube ic = new IncidenceCube(30);
     //shuffle makes n^3 +/-1-moves
-    int i = ic.shuffle();//optional
+    int i = ic.shuffle();//if you want to shuffle the cube
     ic.drawIncidenceCube();//draw the Incidence Cube in a new Window.
 ```
 
