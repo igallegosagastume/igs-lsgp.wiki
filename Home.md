@@ -2,7 +2,7 @@
 <img src="http://s18.postimg.org/91kbfsxqh/30_11.png" alt="Mixed Incidence Cube"/>
 </p>
 
-//![Mixed Incidence Cube](http://s18.postimg.org/91kbfsxqh/30_11.png)
+--![Mixed Incidence Cube](http://s18.postimg.org/91kbfsxqh/30_11.png)
 
 
 #Welcome to igs-lsgp (*) !!
