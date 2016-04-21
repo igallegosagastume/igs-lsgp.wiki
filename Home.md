@@ -1,7 +1,8 @@
 <div style="text-align:center">
-![Mixed Incidence Cube](http://s18.postimg.org/91kbfsxqh/30_11.png)
+<img src="http://s18.postimg.org/91kbfsxqh/30_11.png"/>
 </div>
 
+![Mixed Incidence Cube](http://s18.postimg.org/91kbfsxqh/30_11.png)
 #Welcome to igs-lsgp (*) !!
 
 Within this project, you will find a bunch of **Java** methods that address the problem of **generating random Latin Squares that are approximately uniformly distributed**. For example, [two implementations](the-jacomatt-package) of the Jacobson & Matthews' method: one that seeks efficiency and the other that presents the results and the generation process in a graphical form (using OpenGL). This graphical process is useful for educational purposes.
