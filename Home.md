@@ -1,6 +1,6 @@
-<center>
+<p align="center">
 <img src="http://s18.postimg.org/91kbfsxqh/30_11.png"/>
-</center>
+</p>
 
 ![Mixed Incidence Cube](http://s18.postimg.org/91kbfsxqh/30_11.png)
 #Welcome to igs-lsgp (*) !!
