@@ -19,7 +19,7 @@ The basic usage of the API is as follows:
 
 ### Jacobson & Matthews method implementation
 
-The basic use of the [jacomatt package](the jacomatt package) is as follows:
+The basic use of the [jacomatt package](07 The jacomatt package) is as follows:
 
 ```java
     IRandomLatinSquareGenerator generator = new JacobsonMatthewsLSGenerator(n);
