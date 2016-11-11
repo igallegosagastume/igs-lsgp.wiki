@@ -14,4 +14,4 @@ It implements the McKay-Wormald method for generating Latin Rectangles of k * n 
     System.out.println(ls);
 ```
 
-That writes in the console a ILatinSquare _ls_ that is really a ILatinRectangle.
+That writes in the console a ILatinSquare "ls" that is really a ILatinRectangle.
