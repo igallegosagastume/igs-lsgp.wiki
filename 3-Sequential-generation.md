@@ -1,6 +1,6 @@
 ### Introduction
 
-The `seqgen` package contains 4 different implementations for generating random Latin squares. Its methods will be called `SeqGen`, because they fill the matrix in sequential order (the simplest form possible), from left to right in each row and completing rows from top to bottom. They all extend class `AbstractSequentialGenerator`, which provides the default functionality of the method generateLS():
+The `seqgen` package contains 4 different implementations for generating random Latin squares. Its methods will be called `SeqGen`, because they fill the matrix in sequential order, from left to right in each row and completing rows from top to bottom. This is simplest method possible, as you would do it with a pencil an a piece of paper. All the 4 method extend class `AbstractSequentialGenerator`, which provides the default functionality of the method generateLS():
 
   * SeqGenWithBacktracking: sequential generation with backtracking for orders up to 30 approx.
   * SeqGenWithRestartingRow: when a conflict is encountered, the generation of the row begins again (with no track of failed attempts)
