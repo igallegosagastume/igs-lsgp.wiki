@@ -1,6 +1,6 @@
 Within this package you will find the classes related to the Jacobson & Matthews method for generating Latin squares.
 
-Basically, it is composed by 3 main classes:
+Basically, it is composed by 3 main model classes:
   * `IncidenceCube`
   * `IncidenceCubeWithDebugging`
   * `EfficientIncidenceCube`
