@@ -1,7 +1,5 @@
 ##McKay Wormald latin rectangle generation method
  
-This method is under development, but it can be used already.
-
 It implements the McKay-Wormald method for generating Latin Rectangles of k * n where k=O(n^(1/3)). The usage is like this:
 
 ```java
@@ -16,4 +14,4 @@ It implements the McKay-Wormald method for generating Latin Rectangles of k * n 
     System.out.println(ls);
 ```
 
-That gives a ILatinSquare ls that is really a ILatinRectangle.
+That writes in the console a ILatinSquare _ls_ that is really a ILatinRectangle.
