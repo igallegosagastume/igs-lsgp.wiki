@@ -1,6 +1,6 @@
 ### Project name and purpose
 
-**igs-lsgp** stands for _"Ignacio Gallego Sagastume's Latin Square Generation Package"_. It's an eclipse Java project that contains algorithms to generate random Latin Squares that are approximately uniformly distributed, with applications in cryptography (the LSs can be used as keys for symmetric algorithms or as key generators).
+**igs-lsgp** stands for _"Ignacio Gallego Sagastume's Latin Square Generation Package"_. It's an eclipse Java project that contains algorithms to generate random Latin Squares that are approximately uniformly distributed, with applications in cryptography (the LSs can be used as keys for symmetric algorithms or as key generators) and statistics.
 
 Some of these methods are well known (like the Jacobson & Matthews'), others were extracted from comments on mathematical forums (the restarting method and the graph method), and others were invented by me (the random-swapping method). All of these methods were developed in ``Java`` as part of my Master thesis work in 2015.
 
