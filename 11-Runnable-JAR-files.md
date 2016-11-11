@@ -1,4 +1,26 @@
-As an entry point to every implementation in the igs-lsgp package, you can generate runnable JAR files from any of the `Main` classes. The usage of the JAR is for example, from the `Main` class of the `jacomatt` Java package:
+As an entry point to every implementation in the igs-lsgp package, you can generate runnable JAR files from any of the `Main` classes. For example:
+
+    C:\Users\igallego\Blue Montag Software>java -jar generator.jar
+    ________________________________________________________________________________
+    igs-lsgp (Ignacio Gallego Sagastume's Latin Square generation package).
+    © 2014-2016 by Mg. Ignacio Gallego Sagastume.
+    ________________________________________________________________________________
+    Usage: <method> <order> [WRITE <path> | REPEAT <times> [VERBOSE <TRUE|FALSE> ] ]
+    
+    Where <method> ::= back       |
+                       product    |
+                       swapping   |
+                       restart    |
+                       graph      |
+                       jm         |
+                       mckay      |
+                       ocarrollr  |
+                       selvi
+    ________________________________________________________________________________
+
+
+
+The usage of the JAR is for example, from the `Main` class of the `jacomatt` Java package:
 
     C:\Users\igallego\igs-lsgp>java -jar jacomatt64.jar
     
