@@ -18,4 +18,5 @@ Other methods to solve the problem of generation of random Latin squares with va
 * [Koscielny product](04 Koscielny product) of two LSs (very fast but not uniformly distributed)
 * The [method with random-swapping](05 Method with random swapping): The method is fast with a not uniform but acceptable distribution for orders greater than 30
 * [Method with replacement graph](06 Method with replacement graph): Very fast generation with a not uniform but acceptable distribution for orders greater than 30
+* [McKay-Wormald](08 McKay Wormald generation): Method for generating Latin rectangles
 * [Selvi's modified version of O'Carroll's algorithm](09 About O'Carroll and Selvi et.al.): A small note about these implementation
