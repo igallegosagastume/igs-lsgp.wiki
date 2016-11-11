@@ -1,6 +1,6 @@
 ## Usage of the Package
 
-### Simple Generation 
+### Sequential Generation 
 
 The basic usage of the API is as follows:
 
