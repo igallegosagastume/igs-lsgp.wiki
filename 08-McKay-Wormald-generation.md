@@ -1,4 +1,4 @@
-##McKay Wormald latin rectangle generation method
+## McKay Wormald latin rectangle generation method
  
 It implements the McKay-Wormald method for generating Latin Rectangles of k * n where k=O(n^(1/3)). The usage is like this:
 
