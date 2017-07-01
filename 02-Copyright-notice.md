@@ -16,13 +16,15 @@ https://jogamp.org/wiki/index.php/Setting_up_a_JogAmp_project_in_your_favorite_I
 
 ### Downloading the project
 
-If you download the sources, please see the [API usage](10 API usage) page for sample modes of usage of the package. Also, you can download the latest release, to use the generator.jar directly in Windows.
+If you download the sources, please see the [API usage](10-API-usage) page for sample modes of usage of the package. Also, you can download the latest release, to use the generator.jar directly in Windows.
 
-To learn more about the implementation, you can see [the jacomatt package](07 The jacomatt package) and the [basic sequential implementations](03 Sequential generation).
+To learn more about the implementation, you can see [the jacomatt package](07-The-jacomatt-package) and the [basic sequential implementations](03-Sequential-generation).
 
 ### Contribute
 
 Any feedback, help or comments are welcome. Feel free to report issues and contribute to the project.
+
+Also, if you found the project interesting and liked to contribute donating a small amount of money, you can do it pressing the "Donate" button in the main page. Thank you a lot!
 
 Best regards.
 
