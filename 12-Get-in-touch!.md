@@ -6,4 +6,4 @@ Enjoy!
 
 Mg. Ignacio Gallego Sagastume
 
-[Blue Montag Software blog](http://bluemontagsoftware.blogspot.com.ar)
+[Blue Montag Software](http://bluemontagsoftware.blogspot.com.ar)
