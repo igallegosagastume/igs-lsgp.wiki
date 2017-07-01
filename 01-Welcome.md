@@ -4,8 +4,7 @@
 
 <!--   ![Mixed Incidence Cube](http://s18.postimg.org/91kbfsxqh/30_11.png)   -->
 
-
-#Welcome to igs-lsgp (*) !!
+# Welcome to igs-lsgp (*) !!
 
 This project is a free library (see [Copyright notice](02-Copyright-notice)), a **Java** framework that address the problem of **generating random Latin Squares that are approximately uniformly distributed**. For example, [two implementations](07-The-jacomatt-package) of the Jacobson & Matthews' method: one that seeks efficiency and the other that presents the results and the generation process in a graphical form (using OpenGL). This graphical process is useful for educational purposes.
 
