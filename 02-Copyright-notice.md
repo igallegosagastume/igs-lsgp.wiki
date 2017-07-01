@@ -26,6 +26,10 @@ Any feedback, help or comments are welcome. Feel free to report issues and contr
 
 Also, if you found the project interesting and liked to contribute donating a small amount of money, you can do it pressing the "Donate" button in the main page. Thank you a lot!
 
+<a href="https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=ignaciogallego%40gmail%2ecom&lc=AR&item_name=Blue%20Montag%20Software&item_number=github%2dbutton&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted">
+<img src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" border="0" alt="PayPal - The safer, easier way to pay online!">
+</a>
+
 Best regards.
 
 Ignacio Gallego Sagastume.
